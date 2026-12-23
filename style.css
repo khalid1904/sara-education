@@ -1,0 +1,134 @@
+@font-face{font-family:DM;src:url(assets/dm-sans.woff2);font-weight:100 1000;font-display:swap}
+@font-face{font-family:Bric;src:url(assets/bricolage-grotesque.woff2);font-weight:200 800;font-display:swap}
+:root{--ink:#171821;--blue:#254fe0;--yellow:#ffda39;--paper:#fffdf6;scroll-behavior:smooth;scroll-padding-top:24px}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{font:17px/1.55 DM,sans-serif;color:var(--ink);background:var(--paper)}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,input,select,textarea{font:inherit}
+button{border:none;background:none;padding:0}
+:focus-visible{outline:3px solid #ac3495;outline-offset:5px}
+.wrap{width:min(87%,1210px);margin:auto}
+header,.row,.brand,nav,.btn,.actions,footer .wrap{display:flex;align-items:center}
+header,.row,footer .wrap{justify-content:space-between}
+header{height:96px;position:relative;z-index:2}
+.brand{gap:9px;font:800 36px/1 Bric,sans-serif;letter-spacing:-1.6px}
+.brand img{width:46px}
+nav{gap:clamp(24px,3vw,50px);font-weight:600;font-size:16px}
+nav a{position:relative}
+nav a:hover,nav a.current{color:var(--blue)}
+.current:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:4px;background:var(--yellow);border-radius:80% 40%;transform:rotate(-3deg)}
+.btn{display:inline-flex;justify-content:center;gap:12px;border-radius:100px;padding:15px 25px;font-weight:700;background:var(--blue);color:white;transition:transform .2s,box-shadow .2s;font-size:16px;line-height:1.4}
+.btn:hover{transform:translateY(-3px);box-shadow:0 4px 0 var(--ink)}
+.btn svg,.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+header .btn{padding:13px 23px}
+.menu{display:none}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(42px,4.7vw,72px) 0 clamp(66px,6.5vw,100px)}
+.hero img{width:103%;height:auto;mix-blend-mode:multiply}
+h1,h2,h3{font-family:Bric,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1.04}
+h1{font-size:clamp(52px,6.36vw,90px)}
+.mark{position:relative;display:inline-block;white-space:nowrap}
+.mark svg{position:absolute;width:98%;bottom:-.16em;height:.23em;left:0;z-index:-1}
+.hero p{font-size:clamp(18px,1.5vw,22px);color:#46464d;max-width:23em;margin:36px 6% 32px 0}
+.actions{gap:16px;flex-wrap:wrap}
+.outline{background:transparent;color:var(--ink);border:1.7px solid;padding:13.3px 23px}
+h2{font-size:clamp(38px,4vw,56px)}
+h3{font-size:34px}
+section:not(.hero){padding:80px 0}
+@font-face{font-family:Tamil;src:url(assets/tamil.woff2);font-weight:100 900;font-display:swap}
+.tools{display:flex;align-items:center;gap:24px}
+#language{font:700 15px DM,Tamil,sans-serif}
+#language:hover{color:var(--blue)}
+#courses{background:#f1f5ff;text-align:center;padding-top:60px}
+.classes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.course{background:#ffea99;border:2px solid;border-radius:24px;text-align:left;overflow:hidden;display:flex;flex-direction:column;align-self:start}
+.course:nth-child(2){background:#c5e5ff}
+.course:nth-child(3){background:#ffd7c3}
+.course>button{padding:28px;width:100%;text-align:left}
+.course .art{width:78px;height:76px;flex-shrink:0;transform:rotate(10deg)}
+.course span{display:flex;align-items:center;justify-content:space-between;font-weight:700;margin-top:22px;border-top:1px solid #17182155;padding-top:18px}
+.course [aria-expanded=true] .icon{transform:rotate(45deg)}
+.info{padding:0 28px 28px}
+.info p{margin-bottom:20px}
+.split{display:grid;grid-template-columns:43% 57%;font-size:19px}
+.split p{margin-bottom:22px;color:#444653}
+#faq,details+details{border-top:1px solid #ccc}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:15px;cursor:pointer;font-weight:700;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:28px;line-height:1}
+details[open] summary:after{content:'−'}
+details button{color:var(--blue);text-decoration:underline}
+#contact{background:var(--yellow)}
+footer{padding:35px 0}
+dialog{color:inherit;width:min(92%,490px);background:var(--paper);border:2px solid;border-radius:22px;padding:32px}
+dialog::backdrop{background:#12152b88}
+body:has(dialog[open]){overflow:hidden}
+dialog h2{font-size:34px;margin:0 25px 25px 0}
+#close{position:absolute;right:20px;top:12px;font-size:32px}
+label{display:block;font-weight:700;margin-bottom:14px}
+select,textarea{display:block;width:100%;padding:10px;border:1px solid #aaa;border-radius:9px;background:white;color:inherit;font-size:16px;font-weight:400;margin-top:5px}
+#notice,output{display:block;font-size:15px;margin:12px 0}
+:lang(ta):is(body,h1,h2,h3){font-family:DM,Tamil,sans-serif;line-height:1.55;letter-spacing:0}
+html:lang(ta) h1{font-size:clamp(32px,3.65vw,52px)}
+html:lang(ta) h2{font-size:clamp(26px,2.6vw,38px)}
+html:lang(ta) h3{font-size:24px}
+html:lang(ta) .btn,html:lang(ta) nav{font-size:14px}
+html:lang(ta) .split{font-size:16px}
+html:lang(ta) .hero p{font-size:17px}
+@media(max-width:1100px){
+.wrap{width:91%}
+nav,.tools{gap:18px}
+.actions{gap:10px}
+.btn,.outline{font-size:15px;padding-inline:17px}
+.course>button{padding:19px}
+.course .art{width:60px}
+.classes{gap:14px}
+}
+@media(max-width:940px){
+nav{display:none;position:absolute;top:100%;width:100%;background:var(--paper);border:2px solid;border-radius:14px;padding:24px;flex-direction:column}
+nav.open,.menu{display:flex}
+header{height:78px}
+.hero p{font-size:17px}
+.hero img{width:100%}
+.split{grid-template-columns:36% 1fr;gap:20px}
+.course .row{flex-direction:column-reverse;align-items:start}
+#contact .row{flex-wrap:wrap;gap:22px}
+}
+@media(max-width:760px){
+.wrap{width:89%}
+.hero,.split,.classes{grid-template-columns:1fr}
+.hero{text-align:center;gap:40px;padding:38px 0 46px}
+h1{font-size:clamp(40px,11.5vw,72px)}
+.hero p{margin:28px auto 24px}
+.actions{justify-content:center}
+.hero img{width:min(100%,490px);margin:auto}
+.brand{font-size:27px;gap:5px}
+.brand img{width:34px}
+.tools{gap:14px}
+header .btn{font-size:14px;padding:10px 14px}
+header .btn svg{display:none}
+section:not(.hero),#courses{padding:48px 0}
+.course .row{flex-direction:row;align-items:center}
+.course .art{width:74px}
+.course>button{padding:16px 24px 20px}
+.course span{margin-top:10px}
+.classes{margin-top:26px}
+.split{font-size:17px}
+h2 br{display:none}
+#contact .row{align-items:start;flex-direction:column}
+.btn{font-size:14px;gap:7px;padding-inline:15px}
+html:lang(ta) h1{font-size:clamp(24px,7.1vw,43px)}
+html:lang(ta) .btn{font-size:12px}
+}
+@media(max-width:410px){
+header .btn{display:none}
+.actions .btn{padding-inline:11px;font-size:13px}
+dialog{padding:24px 18px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.hero img{filter:contrast(1.045)}
+.hero p{text-wrap:balance}
+@media(min-width:761px) and (max-width:940px){
+html:lang(ta) h1{font-size:3.52vw}
+html:lang(ta) .actions .btn{font-size:12px;padding-inline:10px}
+}
