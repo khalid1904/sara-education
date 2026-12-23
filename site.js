@@ -52,9 +52,9 @@ $('.menu').onclick=()=>toggleMenu(!nav.classList.contains('open'))
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))toggleMenu(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)})
 const art=[
-  '<path fill="#578cff" d="M17 21h50v59H17z"/><path fill="white" d="M22 15h48v58H22z"/><path fill="#fff" d="M29 31h30m-30 9h20m-20 9h13"/><path fill="#ff7657" d="M41 69l4-15 30-36 10 8-29 37z"/><path d="M45 54l11 9M68 27l10 8"/>',
+  '<path fill="#8bceff" d="M17 21h50v59H17z"/><path fill="white" d="M22 15h48v58H22z"/><path fill="#fff" d="M29 31h30m-30 9h20m-20 9h13"/><path fill="#ff7657" d="M41 69l4-15 30-36 10 8-29 37z"/><path d="M45 54l11 9M68 27l10 8"/>',
   '<path fill="white" d="M37 14v26L14 73q-4 9 6 9h56q10 0 5-9L57 40V14z"/><path fill="#68cc9a" d="M28 54q10-7 20 0t19 0l14 19q5 9-5 9H20q-10 0-6-9z"/><rect x="32" y="9" width="30" height="8" rx="4" fill="#fff"/><circle cx="37" cy="67" r="4" fill="white"/><circle cx="71" cy="31" r="5" fill="white"/><circle cx="80" cy="14" r="3"/>',
-  '<path fill="#ffce37" d="M17 34v31q30 22 60 0V34z"/><path fill="#5978f7" d="M3 32L47 12l44 20-44 21z"/><path d="M47 32l35 10v23"/><path fill="#ffce37" d="M82 60l-7 19h14z"/><ellipse cx="47" cy="32" rx="5" ry="3"/>'
+  '<path fill="#ffce37" d="M17 34v31q30 22 60 0V34z"/><path fill="#99baff" d="M3 32L47 12l44 20-44 21z"/><path d="M47 32l35 10v23"/><path fill="#ffce37" d="M82 60l-7 19h14z"/><ellipse cx="47" cy="32" rx="5" ry="3"/>'
 ]
 $('.classes').innerHTML=art.map((drawing,i)=>`
 <article class="course">
